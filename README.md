@@ -1,4 +1,4 @@
-# Proxy_Removed_API
+# Proxy Removed
 The  API is an innovative tool designed to revolutionize the process of lead generation in the digital marketing and sales landscape.It will extract email and name form the domains By harnessing the power of domain information, this API specializes in creating valuable leads based on domain-associated names and email addresses.
 
 
